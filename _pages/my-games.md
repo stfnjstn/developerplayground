@@ -17,6 +17,47 @@ The Lite version is free but supported by AdMob ads, which may involve tracking 
 
 For a better experience, consider the paid version! It’s ad-free, collects no data, and costs less than a single cup of coffee.
 
+## Tilt To Survive (Lite):
+
+Tilt your device to steer a puck across platforms floating in the void. No buttons, no joystick — just balance.
+
+Roll through eleven worlds full of traps: grinders and spike walls, switches and locked doors, lasers, fans and magnets, lifts, teleporters and conveyor belts, water and lava, rafts that ferry you across rivers, cannons, saws and flamethrowers, and storms of acid rain, hail and lightning. Every level hides coins and a par time to beat.
+
+Key Features:
+- 56 handcrafted levels in 11 worlds, each world with a look of its own
+- Up to three stars per level: finish it, beat the par time, collect every coin
+- Race your own ghost: your best run replays as a translucent puck
+- Checkpoints in longer levels
+- Endless mode: survive as long as you can
+- Three settings, Easy to Hard, each keeping its own stars
+
+**[Release Post](/tilt-to-survive-released/)**
+
+**Supported platforms:** iPhone, iPad
+
+**First Release:** 12/2026, **Last Update:** 12/2026, **Current version:** 1.0
+
+<div style="display: flex; justify-content: space-around; align-items: center;">
+  <div style="text-align: center;">
+    <a href="https://apps.apple.com/app/tilt-to-survive-lite/id6829832645">
+      <img src="/assets/Download.svg" alt="Download">
+    </a>
+    <p>Lite Version</p>
+  </div>
+  <div style="text-align: center;">
+    <a href="https://apps.apple.com/app/idTODO-TDS">
+      <img src="/assets/Download.svg" alt="Download" >
+    </a>
+    <p>Full Version</p>
+  </div>
+  <div></div>
+</div>
+
+![TDS0](/assets/games/TDS/TDS_01_Foundry.png)| ![TDS1](/assets/games/TDS/TDS_02_Timber.png)
+![TDS2](/assets/games/TDS/TDS_04_MovingParts.png)| ![TDS3](/assets/games/TDS/TDS_09_Title.png)
+
+---
+
 ## The Last F(l)ight Home (Lite):
 
 Arcade side-scrolling space shooter. You sit in the cockpit of a lone fighter with a very long way still to go: you fly right, the world scrolls past, and none of it wants to let you through — canyon walls closing in, gun turrets dug into the rock, crawlers working along the floor and the ceiling, and squadrons coming at you out of the distance.
