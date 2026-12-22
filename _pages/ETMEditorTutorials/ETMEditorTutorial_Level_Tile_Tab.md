@@ -4,7 +4,7 @@ permalink: /ETMEditorTutorials/ETMEditorTutorial_Level_Tile_Tab/
 title: Tutorial - Tiles, Triggers and Actions
 description: Tiles, Triggers and Actions
 date: 2025-01-22 19:02:46 -0000
-last_modified_at: 2026-09-13 12:00:00 -0000
+last_modified_at: 2026-12-22 12:00:00 -0000
 publish: true
 pin: false
 categories: [Apps]
@@ -112,9 +112,11 @@ The triggers of the selected tile are listed at the bottom of the tile settings.
 - ***unhide:***
   Unhide action. If the tile is hidden, it will be unhidden. If it is unhidden, it remains unhidden.
 - ***showWallText:***
-  Show a text on a wall. Text is specified in the wallText property of the tile.
+  Show a text on a wall. Text is specified in the wallText property of the tile. Besides walls it also works on torches, fountains and alcoves <span style="background-color: #4CAF50; color: white; padding: 3px 8px; border-radius: 12px; font-size: 0.85em; margin-left: 5px;">R4.12</span>.
 - ***hideWallText:***
-  Hide a text on a wall. Text is specified in the wallText property of the tile.
+  Hide a text on a wall. Text is specified in the wallText property of the tile. Besides walls it also works on torches, fountains and alcoves <span style="background-color: #4CAF50; color: white; padding: 3px 8px; border-radius: 12px; font-size: 0.85em; margin-left: 5px;">R4.12</span>.
+
+  Wall text and the other actions of a tile are independent: lighting or putting out a torch, or opening a fountain or alcove, does not change its text, and showing or hiding the text does not change the torch, fountain or alcove.
 - ***castSpell:***
   A spell will be cast at the target position. The target position, the spell and for some spells like a fireball the direction must be specified.
   For spells that grow with their strength you can also set the **Spell Strength** from 1 to 6. Level 1 is the plain spell; higher levels make it stronger: more damage for Fire Ball, Lightning Bolt, Poison Bolt and Poison Cloud, a longer effect for Freeze, Fear, Poison, the boost spells, Invisibility and Look Through Wall, and a bigger dimming step for Darkness (up to three times the effect at level 6). Spells without strength show no stepper and are always cast at level 1. Triggers from older level packs have no strength and are cast at level 1.
@@ -130,6 +132,18 @@ The triggers of the selected tile are listed at the bottom of the tile settings.
 ## Textures & Wall Text
 
 On some tiles, like doors and wall switches, you can select another 3D model. On other tiles like walls you can select textures per side and/or a wall text; free tiles offer floor and ceiling. Each side is a section with the current texture, a **+** to pick one and a trash button to go back to the default. The wall text field has an eye button that shows or hides the text in the game (a hidden text can be revealed by a _showWallText_ action) and a trash button to clear it.
+
+### Textures and themes <span style="background-color: #4CAF50; color: white; padding: 3px 8px; border-radius: 12px; font-size: 0.85em; margin-left: 5px;">R4.12</span>
+
+The textures you can pick come from the level's theme (see [Level Settings](/ETMEditorTutorials/ETMEditorTutorial_Level_Settings_Tab/)): its default texture and its numbered variants, for example the default wall and wall variants 1 to 9. A side without a texture of its own shows the theme's default, so changing the theme changes it too.
+
+| Tile | Textures per side | Wall text |
+|---|---|---|
+| Walls, movable and fake walls, walls with a key lock | ✓ | ✓ |
+| Wall switches | ✓ (plus the switch model) | ✓ |
+| Torches | ✓ | ✓ — on the torch's side it sits below the holder |
+| Fountains, alcoves | — | ✓ — on the side with the opening it sits above it |
+| Free tiles | floor and ceiling | — |
 
 ![Tile Textures](/assets/ETMEditor/TextureDoor.jpg) | ![Tile Textures](/assets/ETMEditor/TextureWall.jpg)
 
